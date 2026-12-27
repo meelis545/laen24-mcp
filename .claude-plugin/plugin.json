@@ -1,0 +1,23 @@
+{
+  "name": "laen24",
+  "version": "1.0.0",
+  "description": "Compare Estonian loan amounts, terms and APR examples with dated sources.",
+  "author": {
+    "name": "Credit Season OÜ",
+    "email": "info@laen24.com",
+    "url": "https://laen24.com/mcp-server/"
+  },
+  "homepage": "https://laen24.com/mcp-server/",
+  "repository": "https://github.com/meelis545/laen24-mcp",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "estonia",
+    "consumer-credit",
+    "loan-comparison",
+    "financial-data",
+    "estonian",
+    "streamable-http"
+  ]
+}

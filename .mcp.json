@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "laen24": {
+      "type": "http",
+      "url": "https://laen24.com/mcp"
+    }
+  }
+}

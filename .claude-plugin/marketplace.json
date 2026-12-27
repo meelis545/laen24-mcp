@@ -1,0 +1,21 @@
+{
+  "name": "laen24",
+  "owner": {
+    "name": "Credit Season OÜ",
+    "email": "info@laen24.com",
+    "url": "https://laen24.com/mcp-server/"
+  },
+  "metadata": {
+    "description": "Compare Estonian loan amounts, terms and APR examples with dated sources.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "laen24",
+      "source": "./",
+      "description": "Compare Estonian loan amounts, terms and APR examples with dated sources.",
+      "version": "1.0.0",
+      "strict": true
+    }
+  ]
+}

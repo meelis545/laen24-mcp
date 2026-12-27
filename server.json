@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.laen24/mcp-server",
+  "title": "Laen24 — Estonian Loan Comparison",
+  "description": "Compare Estonian loan amounts, terms and APR examples with dated sources.",
+  "version": "1.0.0",
+  "websiteUrl": "https://laen24.com/mcp-server/",
+  "repository": {
+    "url": "https://github.com/meelis545/laen24-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://laen24.com/laen24-mcp-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://laen24.com/mcp"
+    }
+  ]
+}
