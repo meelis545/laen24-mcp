@@ -1,5 +1,7 @@
 <p align="center"><img src="icon.png" width="120" height="120" alt="Laen24 logo"></p>
 
+[![Laen24 MCP connector](https://glama.ai/mcp/connectors/com.laen24/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.laen24/mcp-server)
+
 # Laen24 MCP Server
 
 Would a €1,500 loan over 12 months fit a lender’s published terms? And was the APR on its website calculated for that same amount and term?
